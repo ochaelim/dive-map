@@ -6,9 +6,14 @@ const map = L.map('map', {
   zoomControl: true,
 });
 
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-  attribution: '© OpenStreetMap © CARTO | Blue Wave Dive',
-  maxZoom: 19,
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+  attribution: '© Esri, GEBCO, NOAA | Blue Wave Dive',
+  maxZoom: 13,
+}).addTo(map);
+
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 13,
+  pane: 'overlayPane',
 }).addTo(map);
 
 const diffLabel = { 1: '입문', 2: '초급', 3: '중급', 4: '고급', 5: '전문' };

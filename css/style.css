@@ -4,7 +4,7 @@ html, body { height: 100%; width: 100%; font-family: 'Segoe UI', Arial, sans-ser
 #map {
   height: 100vh;
   width: 100%;
-  background: #0a1628;
+  background: #b0cfe0;
 }
 
 /* Filter Bar */
