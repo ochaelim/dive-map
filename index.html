@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌊 Dive Map | Blue Wave Dive</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <div id="site-panel" class="site-panel hidden">
+    <button id="close-panel" class="close-btn">✕</button>
+    <div id="panel-content"></div>
+  </div>
+
+  <div id="filter-bar">
+    <div class="filter-group">
+      <label>난이도</label>
+      <select id="filter-difficulty">
+        <option value="">전체</option>
+        <option value="1">입문</option>
+        <option value="2">초급</option>
+        <option value="3">중급</option>
+        <option value="4">고급</option>
+        <option value="5">전문</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>지역</label>
+      <select id="filter-region">
+        <option value="">전체</option>
+        <option value="Southeast Asia">Southeast Asia</option>
+        <option value="Pacific">Pacific</option>
+        <option value="Red Sea">Red Sea</option>
+        <option value="Caribbean">Caribbean</option>
+        <option value="Indian Ocean">Indian Ocean</option>
+        <option value="Mediterranean">Mediterranean</option>
+        <option value="Europe">Europe</option>
+        <option value="Atlantic">Atlantic</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="toggle-label">
+        <input type="checkbox" id="filter-season" />
+        성수기만
+      </label>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/dive-sites.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>
